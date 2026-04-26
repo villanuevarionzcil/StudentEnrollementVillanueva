@@ -1,0 +1,3 @@
+studentenrollment.NewClass
+com.enrollment.gui.StudentManagementWindow$1
+com.enrollment.gui.StudentManagementWindow
